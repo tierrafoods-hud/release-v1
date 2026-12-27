@@ -18,4 +18,5 @@ profiles without gaps between layers the median difference was 0.06 g/kg, the 95
 more where carbon falls steeply with depth.
 
 Gaps make a larger difference, because `ithir` also averages the curve across them. In profile 1495463, which was
-sampled at 0-6, 12-16 and 16-33 cm, the 5-15 cm layer has 126 g/kg here and 168 g/kg in `ithir`.
+sampled at 0-6, 12-16 and 16-33 cm, the 5-15 cm layer would have 126 g/kg here and has 168 g/kg in `ithir`. The release
+drops this layer, because less than half of it was sampled.

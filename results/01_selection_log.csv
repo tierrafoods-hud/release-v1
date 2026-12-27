@@ -1,0 +1,10 @@
+rule,layers,profiles
+layers with all five properties,342342,75148
+"mineral layer, not organic surface",342213,75147
+"valid depths, starting above 30 cm",155653,73972
+location known to 1 km or better,122141,57172
+clay + sand + silt within 90-110 %,122141,57172
+"organic carbon 0-580 g/kg, pH 2-12",122135,57172
+not a copy of another profile,115545,53599
+not on a placeholder coordinate,111396,51851
+country has 500 or more profiles,101576,46872

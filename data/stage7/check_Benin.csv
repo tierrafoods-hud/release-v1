@@ -1,0 +1,2 @@
+country,neighbour_residual_correlation,locations,layers,edges,edges_within_location,locations_without_neighbour,share_without_neighbour,median_nearest_km
+Benin,0.08260261454043365,517,1546,71853,1584,7,0.013539651837524178,1.6274459898156788

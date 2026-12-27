@@ -1,0 +1,2 @@
+spatial_share,range_km,sample,neighbour_residual_correlation,median_nearest_km,kriging,random_forest,forest_kriging,forest_neighbours,no_graph,sage_knn,sage_knn_carbon
+0.4,300,1,0.5385521811242346,14.716234919976849,0.6003489165196862,0.45021054027624274,0.5620378949070003,0.6199430418040581,0.41063211551296597,0.5601515389913188,0.6325988105071851

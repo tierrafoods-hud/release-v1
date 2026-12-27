@@ -1,0 +1,2 @@
+country,neighbour_residual_correlation,locations,layers,edges,edges_within_location,locations_without_neighbour,share_without_neighbour,median_nearest_km
+Hungary,0.17732781311710247,1173,3406,22008,3324,37,0.03154305200341006,4.5140946463162654

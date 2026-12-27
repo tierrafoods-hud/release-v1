@@ -1,0 +1,2 @@
+country,neighbour_residual_correlation,locations,layers,edges,edges_within_location,locations_without_neighbour,share_without_neighbour,median_nearest_km
+Cameroon,0.1745216647500876,850,2490,48477,2790,66,0.07764705882352942,2.031504420328289

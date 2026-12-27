@@ -1,0 +1,2 @@
+country,neighbour_residual_correlation,locations,layers,edges,edges_within_location,locations_without_neighbour,share_without_neighbour,median_nearest_km
+Australia,0.18579555201957665,632,1910,123943,2098,100,0.15822784810126583,0.45049215549961574

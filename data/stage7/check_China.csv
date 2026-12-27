@@ -1,0 +1,2 @@
+country,neighbour_residual_correlation,locations,layers,edges,edges_within_location,locations_without_neighbour,share_without_neighbour,median_nearest_km
+China,0.20234973030247502,1417,4213,5572,4183,1142,0.8059280169371913,21.90792633360266

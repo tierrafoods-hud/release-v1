@@ -1,0 +1,2 @@
+country,neighbour_residual_correlation,locations,layers,edges,edges_within_location,locations_without_neighbour,share_without_neighbour,median_nearest_km
+Kenya,0.09873826813320288,302,1411,8848,4072,111,0.3675496688741722,7.640297938875981

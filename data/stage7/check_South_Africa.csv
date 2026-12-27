@@ -1,0 +1,2 @@
+country,neighbour_residual_correlation,locations,layers,edges,edges_within_location,locations_without_neighbour,share_without_neighbour,median_nearest_km
+South Africa,0.11157370818898675,480,1513,2962,1855,337,0.7020833333333333,15.782922821943298

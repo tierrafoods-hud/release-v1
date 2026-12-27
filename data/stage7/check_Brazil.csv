@@ -1,0 +1,2 @@
+country,neighbour_residual_correlation,locations,layers,edges,edges_within_location,locations_without_neighbour,share_without_neighbour,median_nearest_km
+Brazil,0.24340313447690384,3546,8650,13832,7125,2262,0.637901861252115,14.789239761524914

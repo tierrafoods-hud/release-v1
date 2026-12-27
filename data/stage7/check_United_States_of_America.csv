@@ -1,0 +1,2 @@
+country,neighbour_residual_correlation,locations,layers,edges,edges_within_location,locations_without_neighbour,share_without_neighbour,median_nearest_km
+United States of America,0.19307518862038728,5921,17138,89148,17094,2083,0.35179868265495695,6.263987505325464

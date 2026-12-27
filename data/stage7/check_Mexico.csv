@@ -1,0 +1,2 @@
+country,neighbour_residual_correlation,locations,layers,edges,edges_within_location,locations_without_neighbour,share_without_neighbour,median_nearest_km
+Mexico,0.19743336343896212,4372,12081,23809,11231,2205,0.5043458371454712,10.06973218509987

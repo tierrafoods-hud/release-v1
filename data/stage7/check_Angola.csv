@@ -1,0 +1,2 @@
+country,neighbour_residual_correlation,locations,layers,edges,edges_within_location,locations_without_neighbour,share_without_neighbour,median_nearest_km
+Angola,0.21705877582028876,951,2868,8999,2995,382,0.40168243953732913,7.852603566022059

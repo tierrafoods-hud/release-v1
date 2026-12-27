@@ -1,0 +1,2 @@
+country,neighbour_residual_correlation,locations,layers,edges,edges_within_location,locations_without_neighbour,share_without_neighbour,median_nearest_km
+Ethiopia,0.18145732897033018,1003,2916,31461,2854,195,0.19441674975074777,3.2012767701504656

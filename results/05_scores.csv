@@ -1,0 +1,352 @@
+country,scheme,model,profiles,r2_log,rmse_log,r2_gkg,rmse_gkg,r2_log_min,r2_log_max
+United States of America,location,depth_mean,6000,0.1146,0.7307,-0.0104,21.9646,0.1145,0.1147
+United States of America,location,kriging,6000,0.3866,0.6082,0.1805,19.781,0.3862,0.3869
+United States of America,location,random_forest,6000,0.5397,0.5269,0.2587,18.8135,0.5387,0.5407
+United States of America,location,forest_kriging,6000,0.5594,0.5154,0.3037,18.2344,0.5576,0.5613
+United States of America,location,forest_neighbours,6000,0.5062,0.5457,0.2394,19.0575,0.5033,0.5095
+United States of America,location,forest_embeddings,6000,0.5444,0.5242,0.2903,18.4086,0.541,0.547
+United States of America,location,no_graph,6000,0.5159,0.5403,0.2659,18.7208,0.5066,0.5218
+United States of America,location,gcn_all_depths_raw_xy,6000,0.287,0.6557,0.1148,20.5593,0.2839,0.29
+United States of America,location,gcn_all_depths,6000,0.3132,0.6436,0.1584,20.0455,0.3068,0.3196
+United States of America,location,gcn_same_depth,6000,0.4662,0.5674,0.247,18.9605,0.46,0.4694
+United States of America,location,gcn_knn,6000,0.4296,0.5865,0.2099,19.4222,0.4228,0.4354
+United States of America,location,sage_knn,6000,0.5082,0.5446,0.2575,18.8286,0.4996,0.5149
+United States of America,location,sage_knn_carbon,6000,0.4793,0.5603,0.244,18.9994,0.4704,0.4865
+United States of America,block,depth_mean,6000,0.1119,0.7318,-0.0113,21.974,0.1107,0.1132
+United States of America,block,kriging,6000,0.2921,0.6533,0.1286,20.3974,0.2867,0.2972
+United States of America,block,random_forest,6000,0.502,0.548,0.2227,19.2657,0.5001,0.5034
+United States of America,block,forest_kriging,6000,0.5103,0.5434,0.248,18.9489,0.508,0.5114
+United States of America,block,forest_neighbours,6000,0.4081,0.5974,0.185,19.727,0.4048,0.4108
+United States of America,block,forest_embeddings,6000,0.4994,0.5494,0.2274,19.2072,0.494,0.505
+United States of America,block,no_graph,6000,0.4917,0.5536,0.2415,19.0303,0.4887,0.4934
+United States of America,block,gcn_all_depths_raw_xy,6000,0.2718,0.6626,0.0986,20.7456,0.2689,0.2735
+United States of America,block,gcn_all_depths,6000,0.2906,0.654,0.1457,20.1965,0.2881,0.2934
+United States of America,block,gcn_same_depth,6000,0.438,0.5821,0.2242,19.2466,0.4333,0.4421
+United States of America,block,gcn_knn,6000,0.3891,0.607,0.1727,19.8746,0.3847,0.3934
+United States of America,block,sage_knn,6000,0.4718,0.5644,0.2229,19.2618,0.4679,0.4774
+United States of America,block,sage_knn_carbon,6000,0.3702,0.6162,0.1818,19.7661,0.3606,0.3876
+Mexico,location,depth_mean,4372,0.0288,0.8811,-0.0656,17.8802,0.0285,0.029
+Mexico,location,kriging,4372,0.4591,0.6575,0.2754,14.7444,0.4569,0.4632
+Mexico,location,random_forest,4372,0.5387,0.6072,0.339,14.0822,0.5375,0.541
+Mexico,location,forest_kriging,4372,0.5617,0.5919,0.3748,13.6951,0.5593,0.5633
+Mexico,location,forest_neighbours,4372,0.5386,0.6073,0.3194,14.2899,0.5373,0.5408
+Mexico,location,forest_embeddings,4372,0.5272,0.6147,0.3285,14.193,0.5244,0.5298
+Mexico,location,no_graph,4372,0.5198,0.6195,0.3026,14.465,0.5175,0.5235
+Mexico,location,gcn_all_depths_raw_xy,4372,0.4542,0.6605,0.2366,15.1338,0.4509,0.4572
+Mexico,location,gcn_all_depths,4372,0.4731,0.649,0.2687,14.812,0.4694,0.4787
+Mexico,location,gcn_same_depth,4372,0.497,0.6341,0.2777,14.7201,0.4928,0.5026
+Mexico,location,gcn_knn,4372,0.4711,0.6502,0.2835,14.6618,0.4676,0.473
+Mexico,location,sage_knn,4372,0.5354,0.6094,0.3332,14.1437,0.533,0.5373
+Mexico,location,sage_knn_carbon,4372,0.5245,0.6165,0.3348,14.1268,0.5198,0.5285
+Mexico,block,depth_mean,4372,0.0116,0.8888,-0.0733,17.9448,0.0072,0.0141
+Mexico,block,kriging,4372,0.3556,0.7176,0.1872,15.6151,0.3405,0.3703
+Mexico,block,random_forest,4372,0.5018,0.631,0.2899,14.5959,0.4993,0.5049
+Mexico,block,forest_kriging,4372,0.5143,0.6231,0.3113,14.374,0.5112,0.5174
+Mexico,block,forest_neighbours,4372,0.4694,0.6512,0.2447,15.0526,0.4628,0.4764
+Mexico,block,forest_embeddings,4372,0.4808,0.6442,0.2607,14.8928,0.4798,0.4817
+Mexico,block,no_graph,4372,0.4892,0.639,0.2698,14.8013,0.485,0.4952
+Mexico,block,gcn_all_depths_raw_xy,4372,0.4305,0.6747,0.194,15.5493,0.4236,0.4436
+Mexico,block,gcn_all_depths,4372,0.4411,0.6684,0.2388,15.1116,0.4345,0.4447
+Mexico,block,gcn_same_depth,4372,0.4626,0.6554,0.2495,15.0049,0.4606,0.4652
+Mexico,block,gcn_knn,4372,0.417,0.6826,0.2337,15.1617,0.406,0.4226
+Mexico,block,sage_knn,4372,0.4932,0.6364,0.2964,14.5284,0.4802,0.5008
+Mexico,block,sage_knn_carbon,4372,0.4262,0.6771,0.2706,14.7928,0.4008,0.4492
+Brazil,location,depth_mean,3594,0.0488,0.6683,-0.0277,16.381,0.0486,0.0491
+Brazil,location,kriging,3594,0.2877,0.5784,0.1056,15.2823,0.287,0.2885
+Brazil,location,random_forest,3594,0.4519,0.5073,0.1852,14.5862,0.451,0.453
+Brazil,location,forest_kriging,3594,0.4899,0.4894,0.2241,14.2336,0.4898,0.4901
+Brazil,location,forest_neighbours,3594,0.4671,0.5003,0.1879,14.5621,0.4618,0.4713
+Brazil,location,forest_embeddings,3594,0.4459,0.5101,0.2066,14.3919,0.4399,0.4499
+Brazil,location,no_graph,3594,0.42,0.5219,0.1604,14.8063,0.4167,0.4256
+Brazil,location,gcn_all_depths_raw_xy,3594,0.3448,0.5547,0.1095,15.2484,0.3418,0.3492
+Brazil,location,gcn_all_depths,3594,0.3478,0.5534,0.1308,15.0641,0.3377,0.3586
+Brazil,location,gcn_same_depth,3594,0.3915,0.5345,0.1545,14.8577,0.3867,0.3994
+Brazil,location,gcn_knn,3594,0.2988,0.5738,0.1061,15.2775,0.2929,0.3049
+Brazil,location,sage_knn,3594,0.4426,0.5116,0.1934,14.5118,0.4352,0.4479
+Brazil,location,sage_knn_carbon,3594,0.4415,0.5121,0.1896,14.5462,0.4377,0.4441
+Brazil,block,depth_mean,3594,0.0424,0.6706,-0.0298,16.3982,0.0412,0.0441
+Brazil,block,kriging,3594,0.1512,0.6313,0.0367,15.8594,0.1486,0.1535
+Brazil,block,random_forest,3594,0.4085,0.527,0.1525,14.8759,0.4066,0.4114
+Brazil,block,forest_kriging,3594,0.4318,0.5166,0.1744,14.6824,0.4277,0.4353
+Brazil,block,forest_neighbours,3594,0.379,0.54,0.1204,15.155,0.3784,0.3799
+Brazil,block,forest_embeddings,3594,0.3922,0.5342,0.1454,14.9378,0.3801,0.3994
+Brazil,block,no_graph,3594,0.3858,0.5371,0.1345,15.0328,0.3767,0.3964
+Brazil,block,gcn_all_depths_raw_xy,3594,0.3154,0.567,0.0965,15.3598,0.3026,0.3227
+Brazil,block,gcn_all_depths,3594,0.3086,0.5698,0.0949,15.3731,0.3002,0.3144
+Brazil,block,gcn_same_depth,3594,0.362,0.5474,0.128,15.0894,0.3569,0.365
+Brazil,block,gcn_knn,3594,0.2422,0.5965,0.0685,15.5958,0.2184,0.2607
+Brazil,block,sage_knn,3594,0.3778,0.5405,0.131,15.0611,0.3557,0.3953
+Brazil,block,sage_knn_carbon,3594,0.3114,0.5686,0.1186,15.1705,0.2947,0.3219
+China,location,depth_mean,1417,0.0294,0.7598,-0.0519,16.9155,0.0286,0.0299
+China,location,kriging,1417,0.4143,0.5903,0.2501,14.282,0.4135,0.4151
+China,location,random_forest,1417,0.5786,0.5007,0.3942,12.8365,0.5767,0.5801
+China,location,forest_kriging,1417,0.6007,0.4874,0.4299,12.4522,0.6001,0.6018
+China,location,forest_neighbours,1417,0.5638,0.5094,0.3655,13.1372,0.56,0.5698
+China,location,forest_embeddings,1417,0.5734,0.5038,0.4023,12.7504,0.565,0.5812
+China,location,no_graph,1417,0.5558,0.514,0.389,12.8872,0.5421,0.5649
+China,location,gcn_all_depths_raw_xy,1417,0.4964,0.5473,0.3286,13.5139,0.4935,0.4992
+China,location,gcn_all_depths,1417,0.5205,0.534,0.3485,13.3108,0.5089,0.5268
+China,location,gcn_same_depth,1417,0.5606,0.5113,0.3888,12.893,0.56,0.5614
+China,location,gcn_knn,1417,0.4421,0.5761,0.2965,13.8319,0.4338,0.4489
+China,location,sage_knn,1417,0.5746,0.503,0.4299,12.453,0.5685,0.5785
+China,location,sage_knn_carbon,1417,0.5778,0.5011,0.4312,12.4379,0.5705,0.588
+China,block,depth_mean,1417,0.0224,0.7626,-0.0546,16.9371,0.0212,0.0232
+China,block,kriging,1417,0.3217,0.6352,0.2199,14.567,0.3144,0.3353
+China,block,random_forest,1417,0.5491,0.5179,0.3727,13.0619,0.5454,0.5548
+China,block,forest_kriging,1417,0.5659,0.5081,0.4022,12.7519,0.5603,0.575
+China,block,forest_neighbours,1417,0.4994,0.5456,0.3419,13.3788,0.4851,0.5107
+China,block,forest_embeddings,1417,0.5458,0.5198,0.3844,12.9397,0.542,0.55
+China,block,no_graph,1417,0.5318,0.5277,0.3747,13.0413,0.5285,0.534
+China,block,gcn_all_depths_raw_xy,1417,0.4876,0.5521,0.3251,13.5491,0.4817,0.4974
+China,block,gcn_all_depths,1417,0.501,0.5448,0.3451,13.3463,0.493,0.5108
+China,block,gcn_same_depth,1417,0.5391,0.5236,0.3824,12.9612,0.5315,0.5436
+China,block,gcn_knn,1417,0.4204,0.5871,0.2961,13.8365,0.4065,0.4308
+China,block,sage_knn,1417,0.5447,0.5204,0.414,12.6206,0.5265,0.5618
+China,block,sage_knn_carbon,1417,0.5064,0.5417,0.4053,12.7186,0.4755,0.5333
+Hungary,location,depth_mean,1175,0.0032,0.562,-0.0505,8.4575,0.0022,0.0039
+Hungary,location,kriging,1175,0.3022,0.4702,0.219,7.2919,0.2961,0.311
+Hungary,location,random_forest,1175,0.5264,0.3874,0.3214,6.7972,0.5177,0.532
+Hungary,location,forest_kriging,1175,0.5376,0.3828,0.3426,6.6902,0.5293,0.5441
+Hungary,location,forest_neighbours,1175,0.516,0.3916,0.3166,6.8215,0.515,0.5172
+Hungary,location,forest_embeddings,1175,0.511,0.3936,0.3181,6.8141,0.5091,0.5137
+Hungary,location,no_graph,1175,0.4934,0.4007,0.3353,6.7276,0.486,0.4974
+Hungary,location,gcn_all_depths_raw_xy,1175,0.2887,0.4747,0.1537,7.5893,0.2775,0.2989
+Hungary,location,gcn_all_depths,1175,0.3055,0.4691,0.1947,7.4021,0.2949,0.3227
+Hungary,location,gcn_same_depth,1175,0.3081,0.4682,0.1949,7.4011,0.2858,0.3334
+Hungary,location,gcn_knn,1175,0.3266,0.4619,0.2331,7.2258,0.3186,0.3393
+Hungary,location,sage_knn,1175,0.4894,0.4022,0.3354,6.7257,0.4775,0.5033
+Hungary,location,sage_knn_carbon,1175,0.4647,0.4118,0.3157,6.8223,0.4512,0.4831
+Hungary,block,depth_mean,1175,-0.0356,0.5728,-0.0707,8.5383,-0.0798,-0.0077
+Hungary,block,kriging,1175,-0.0713,0.5826,-0.0655,8.5178,-0.103,-0.0314
+Hungary,block,random_forest,1175,0.4236,0.4273,0.2596,7.1,0.3894,0.4417
+Hungary,block,forest_kriging,1175,0.4238,0.4272,0.2612,7.0925,0.3906,0.4417
+Hungary,block,forest_neighbours,1175,0.4122,0.4315,0.2389,7.1989,0.3958,0.4251
+Hungary,block,forest_embeddings,1175,0.4042,0.4345,0.2462,7.1643,0.3826,0.417
+Hungary,block,no_graph,1175,0.2761,0.4782,0.1202,7.7302,0.219,0.3835
+Hungary,block,gcn_all_depths_raw_xy,1175,-0.034,0.566,-0.6984,10.2586,-0.4812,0.2406
+Hungary,block,gcn_all_depths,1175,0.0742,0.5403,-4.2494,15.5451,-0.0885,0.2262
+Hungary,block,gcn_same_depth,1175,0.0975,0.5339,-1.106,11.0838,-0.0217,0.2311
+Hungary,block,gcn_knn,1175,0.0689,0.5425,0.0442,8.0607,-0.0561,0.1758
+Hungary,block,sage_knn,1175,0.2396,0.4902,0.1452,7.6239,0.1317,0.3213
+Hungary,block,sage_knn_carbon,1175,0.2071,0.5011,0.0979,7.8368,0.1791,0.2542
+United Republic of Tanzania,location,depth_mean,1067,0.0124,0.6778,-0.0632,10.8212,0.0111,0.0143
+United Republic of Tanzania,location,kriging,1067,0.4327,0.5137,0.3712,8.3221,0.4281,0.4417
+United Republic of Tanzania,location,random_forest,1067,0.54,0.4625,0.5093,7.3517,0.5378,0.5423
+United Republic of Tanzania,location,forest_kriging,1067,0.5672,0.4487,0.5379,7.1341,0.5661,0.5686
+United Republic of Tanzania,location,forest_neighbours,1067,0.5641,0.4503,0.505,7.3839,0.5638,0.5643
+United Republic of Tanzania,location,forest_embeddings,1067,0.558,0.4534,0.5031,7.3982,0.5486,0.5647
+United Republic of Tanzania,location,no_graph,1067,0.5155,0.4747,0.4794,7.572,0.5122,0.5183
+United Republic of Tanzania,location,gcn_all_depths_raw_xy,1067,0.4189,0.5199,0.3747,8.2988,0.4055,0.4287
+United Republic of Tanzania,location,gcn_all_depths,1067,0.4291,0.5153,0.3913,8.1874,0.4145,0.4506
+United Republic of Tanzania,location,gcn_same_depth,1067,0.4375,0.5114,0.4057,8.0893,0.4191,0.4655
+United Republic of Tanzania,location,gcn_knn,1067,0.4621,0.5002,0.4225,7.9744,0.4421,0.4768
+United Republic of Tanzania,location,sage_knn,1067,0.531,0.467,0.5154,7.305,0.5202,0.5423
+United Republic of Tanzania,location,sage_knn_carbon,1067,0.5385,0.4632,0.5144,7.3124,0.5245,0.5535
+United Republic of Tanzania,block,depth_mean,1067,-0.0694,0.7051,-0.1157,11.0843,-0.1088,-0.0069
+United Republic of Tanzania,block,kriging,1067,-0.1408,0.7284,-0.1835,11.4173,-0.1411,-0.1401
+United Republic of Tanzania,block,random_forest,1067,0.3972,0.5293,0.2713,8.957,0.3637,0.4422
+United Republic of Tanzania,block,forest_kriging,1067,0.3882,0.5333,0.2493,9.0921,0.3583,0.4285
+United Republic of Tanzania,block,forest_neighbours,1067,0.3695,0.5415,0.1951,9.4153,0.3567,0.3817
+United Republic of Tanzania,block,forest_embeddings,1067,0.4142,0.5219,0.2907,8.8339,0.3946,0.4247
+United Republic of Tanzania,block,no_graph,1067,0.4477,0.5068,0.3535,8.437,0.4437,0.4509
+United Republic of Tanzania,block,gcn_all_depths_raw_xy,1067,0.3078,0.5671,0.1267,9.8047,0.248,0.3504
+United Republic of Tanzania,block,gcn_all_depths,1067,0.3284,0.5586,0.0845,9.9953,0.2911,0.3867
+United Republic of Tanzania,block,gcn_same_depth,1067,0.323,0.5609,0.1092,9.8557,0.2915,0.3707
+United Republic of Tanzania,block,gcn_knn,1067,0.3766,0.5383,0.2711,8.9559,0.3509,0.4193
+United Republic of Tanzania,block,sage_knn,1067,0.4233,0.5178,0.3009,8.7743,0.4043,0.4417
+United Republic of Tanzania,block,sage_knn_carbon,1067,0.133,0.6333,0.0218,10.3648,-0.0116,0.298
+Ethiopia,location,depth_mean,1008,0.0036,0.6848,-0.0723,14.058,0.0017,0.0049
+Ethiopia,location,kriging,1008,0.4025,0.5303,0.2605,11.6749,0.3984,0.4078
+Ethiopia,location,random_forest,1008,0.4375,0.5145,0.2771,11.5427,0.4318,0.4429
+Ethiopia,location,forest_kriging,1008,0.464,0.5023,0.3024,11.3391,0.4588,0.4706
+Ethiopia,location,forest_neighbours,1008,0.4583,0.5049,0.2913,11.4282,0.4498,0.4689
+Ethiopia,location,forest_embeddings,1008,0.4642,0.5022,0.3185,11.2071,0.4623,0.4652
+Ethiopia,location,no_graph,1008,0.3838,0.5385,0.2362,11.8644,0.3754,0.3936
+Ethiopia,location,gcn_all_depths_raw_xy,1008,0.383,0.5389,0.2409,11.8273,0.3753,0.3938
+Ethiopia,location,gcn_all_depths,1008,0.3815,0.5395,0.2398,11.8367,0.3805,0.3832
+Ethiopia,location,gcn_same_depth,1008,0.3921,0.5349,0.2566,11.7047,0.3816,0.4073
+Ethiopia,location,gcn_knn,1008,0.4127,0.5257,0.2603,11.676,0.4022,0.4202
+Ethiopia,location,sage_knn,1008,0.415,0.5245,0.2723,11.5786,0.3867,0.4564
+Ethiopia,location,sage_knn_carbon,1008,0.4281,0.5187,0.2974,11.378,0.4154,0.4504
+Ethiopia,block,depth_mean,1008,-0.0154,0.6913,-0.0778,14.0941,-0.0415,-0.0021
+Ethiopia,block,kriging,1008,0.1383,0.6368,0.0364,13.3254,0.1346,0.1447
+Ethiopia,block,random_forest,1008,0.2533,0.5926,0.1601,12.4404,0.2033,0.2822
+Ethiopia,block,forest_kriging,1008,0.267,0.5872,0.164,12.4125,0.2159,0.2972
+Ethiopia,block,forest_neighbours,1008,0.2653,0.588,0.143,12.5676,0.2573,0.2706
+Ethiopia,block,forest_embeddings,1008,0.2954,0.5757,0.2047,12.1048,0.2474,0.3232
+Ethiopia,block,no_graph,1008,0.2841,0.5803,0.1785,12.3021,0.2458,0.3312
+Ethiopia,block,gcn_all_depths_raw_xy,1008,0.3305,0.5613,0.2176,12.0083,0.311,0.3631
+Ethiopia,block,gcn_all_depths,1008,0.2663,0.5874,0.1634,12.4154,0.2158,0.3067
+Ethiopia,block,gcn_same_depth,1008,0.2748,0.5842,0.1776,12.3113,0.2495,0.2939
+Ethiopia,block,gcn_knn,1008,0.2551,0.5918,0.0232,13.3741,0.1911,0.2931
+Ethiopia,block,sage_knn,1008,0.2812,0.5814,0.1227,12.7146,0.2209,0.3248
+Ethiopia,block,sage_knn_carbon,1008,0.2348,0.6,0.1111,12.7982,0.2025,0.2624
+Angola,location,depth_mean,970,0.1232,0.634,0.0324,8.5229,0.1226,0.1236
+Angola,location,kriging,970,0.5542,0.4521,0.3561,6.9527,0.5488,0.5617
+Angola,location,random_forest,970,0.716,0.3608,0.5552,5.7782,0.7125,0.7187
+Angola,location,forest_kriging,970,0.7365,0.3476,0.5848,5.5829,0.7337,0.7387
+Angola,location,forest_neighbours,970,0.6905,0.3767,0.5165,6.0247,0.6863,0.6951
+Angola,location,forest_embeddings,970,0.7153,0.3613,0.5526,5.7952,0.71,0.7219
+Angola,location,no_graph,970,0.6808,0.3825,0.524,5.9777,0.6774,0.6841
+Angola,location,gcn_all_depths_raw_xy,970,0.4948,0.4813,0.347,7.0017,0.4885,0.4992
+Angola,location,gcn_all_depths,970,0.4797,0.4884,0.3362,7.059,0.476,0.4832
+Angola,location,gcn_same_depth,970,0.6209,0.4168,0.4741,6.2827,0.5991,0.6342
+Angola,location,gcn_knn,970,0.5604,0.4489,0.3754,6.8477,0.5519,0.5772
+Angola,location,sage_knn,970,0.7031,0.3689,0.5451,5.8432,0.6985,0.71
+Angola,location,sage_knn_carbon,970,0.7015,0.3699,0.5537,5.7882,0.6972,0.7052
+Angola,block,depth_mean,970,0.0534,0.6586,-0.0218,8.757,-0.0202,0.0928
+Angola,block,kriging,970,0.3115,0.5617,0.1273,8.0938,0.2742,0.3345
+Angola,block,random_forest,970,0.665,0.3918,0.4839,6.2232,0.648,0.6769
+Angola,block,forest_kriging,970,0.6818,0.3819,0.5075,6.0799,0.6671,0.6906
+Angola,block,forest_neighbours,970,0.5373,0.4605,0.3589,6.9368,0.5093,0.561
+Angola,block,forest_embeddings,970,0.6563,0.397,0.4547,6.3963,0.6455,0.6673
+Angola,block,no_graph,970,0.6227,0.4159,0.457,6.3812,0.6043,0.6354
+Angola,block,gcn_all_depths_raw_xy,970,0.4475,0.5033,0.2835,7.3342,0.4395,0.4623
+Angola,block,gcn_all_depths,970,0.4437,0.505,0.294,7.28,0.4347,0.4482
+Angola,block,gcn_same_depth,970,0.5748,0.4415,0.4232,6.5801,0.5711,0.5804
+Angola,block,gcn_knn,970,0.5163,0.4708,0.3234,7.1263,0.4962,0.5372
+Angola,block,sage_knn,970,0.6167,0.4191,0.4065,6.6686,0.5876,0.6444
+Angola,block,sage_knn_carbon,970,0.5667,0.4457,0.3718,6.8668,0.5616,0.5703
+Cameroon,location,depth_mean,882,0.0552,0.8873,-0.0725,26.1261,0.0536,0.0565
+Cameroon,location,kriging,882,0.6369,0.5501,0.4834,18.1327,0.6335,0.6397
+Cameroon,location,random_forest,882,0.6883,0.5096,0.5175,17.5221,0.6793,0.6931
+Cameroon,location,forest_kriging,882,0.7029,0.4976,0.5386,17.1346,0.6931,0.708
+Cameroon,location,forest_neighbours,882,0.6758,0.5198,0.5223,17.4343,0.6648,0.6835
+Cameroon,location,forest_embeddings,882,0.6807,0.5158,0.5281,17.3299,0.6711,0.6868
+Cameroon,location,no_graph,882,0.6262,0.558,0.439,18.8933,0.6071,0.6383
+Cameroon,location,gcn_all_depths_raw_xy,882,0.485,0.6546,0.3758,19.9302,0.4264,0.5256
+Cameroon,location,gcn_all_depths,882,0.5091,0.6396,0.3779,19.8958,0.5021,0.5178
+Cameroon,location,gcn_same_depth,882,0.6081,0.5715,0.4331,18.9839,0.599,0.6164
+Cameroon,location,gcn_knn,882,0.6316,0.5541,0.4756,18.2678,0.6229,0.6407
+Cameroon,location,sage_knn,882,0.6686,0.5254,0.5053,17.7408,0.6519,0.6772
+Cameroon,location,sage_knn_carbon,882,0.6588,0.5333,0.5083,17.6903,0.6532,0.6648
+Cameroon,block,depth_mean,882,-0.0878,0.9515,-0.1365,26.8911,-0.1614,0.0197
+Cameroon,block,kriging,882,0.2679,0.7803,0.1881,22.6549,0.179,0.341
+Cameroon,block,random_forest,882,0.3399,0.7409,0.2315,22.0497,0.254,0.3921
+Cameroon,block,forest_kriging,882,0.3737,0.7221,0.2688,21.5318,0.3222,0.4014
+Cameroon,block,forest_neighbours,882,0.2891,0.7691,0.1681,22.9572,0.2087,0.3427
+Cameroon,block,forest_embeddings,882,0.2618,0.7826,0.1365,23.3649,0.1221,0.3563
+Cameroon,block,no_graph,882,0.333,0.7455,0.24,21.968,0.3136,0.3519
+Cameroon,block,gcn_all_depths_raw_xy,882,0.2161,0.8074,0.1558,23.0902,0.1147,0.2795
+Cameroon,block,gcn_all_depths,882,0.2621,0.784,0.2233,22.2176,0.2201,0.2909
+Cameroon,block,gcn_same_depth,882,0.291,0.7672,0.2186,22.1865,0.165,0.3644
+Cameroon,block,gcn_knn,882,0.3309,0.7465,0.2327,22.0608,0.2847,0.355
+Cameroon,block,sage_knn,882,0.2648,0.7789,0.204,22.4107,0.0557,0.393
+Cameroon,block,sage_knn_carbon,882,0.2776,0.7728,0.2003,22.4433,0.0896,0.3773
+Botswana,location,depth_mean,831,0.0075,0.6949,-0.0466,9.234,0.0021,0.0104
+Botswana,location,kriging,831,0.3725,0.5525,0.303,7.5355,0.356,0.3877
+Botswana,location,random_forest,831,0.6397,0.4187,0.6062,5.6606,0.6338,0.6488
+Botswana,location,forest_kriging,831,0.653,0.4108,0.6231,5.5375,0.6439,0.6618
+Botswana,location,forest_neighbours,831,0.6385,0.4194,0.5546,6.0205,0.6294,0.646
+Botswana,location,forest_embeddings,831,0.647,0.4143,0.5524,6.0319,0.6274,0.6612
+Botswana,location,no_graph,831,0.6235,0.428,0.6409,5.4027,0.6144,0.6293
+Botswana,location,gcn_all_depths_raw_xy,831,0.3645,0.556,0.3189,7.4489,0.3455,0.3765
+Botswana,location,gcn_all_depths,831,0.3831,0.5479,0.3322,7.376,0.38,0.3868
+Botswana,location,gcn_same_depth,831,0.3962,0.542,0.3453,7.3031,0.3924,0.4039
+Botswana,location,gcn_knn,831,0.4239,0.5294,0.3568,7.2379,0.4155,0.4306
+Botswana,location,sage_knn,831,0.647,0.4144,0.6337,5.4583,0.6391,0.6551
+Botswana,location,sage_knn_carbon,831,0.6322,0.423,0.6048,5.672,0.6267,0.6417
+Botswana,block,depth_mean,831,-0.0168,0.7034,-0.0582,9.2851,-0.02,-0.0116
+Botswana,block,kriging,831,-0.115,0.7359,-0.0614,9.2989,-0.1924,0.0164
+Botswana,block,random_forest,831,0.4355,0.5241,0.2878,7.6165,0.4305,0.4439
+Botswana,block,forest_kriging,831,0.4362,0.5237,0.3002,7.5504,0.424,0.4586
+Botswana,block,forest_neighbours,831,0.3916,0.5441,0.2475,7.8276,0.3864,0.4001
+Botswana,block,forest_embeddings,831,0.4412,0.5212,0.2941,7.5687,0.3986,0.4725
+Botswana,block,no_graph,831,0.3882,0.5455,0.3716,7.1303,0.3632,0.4168
+Botswana,block,gcn_all_depths_raw_xy,831,0.1704,0.6351,0.1913,8.1129,0.1179,0.2241
+Botswana,block,gcn_all_depths,831,0.2415,0.6071,0.2687,7.7174,0.1905,0.3153
+Botswana,block,gcn_same_depth,831,0.25,0.6038,0.2681,7.7179,0.2137,0.3117
+Botswana,block,gcn_knn,831,0.2743,0.594,0.1723,8.1766,0.2425,0.3248
+Botswana,block,sage_knn,831,0.4324,0.5251,0.3873,7.0252,0.3889,0.4981
+Botswana,block,sage_knn_carbon,831,0.2342,0.6089,0.1823,8.1352,0.0787,0.3132
+Australia,location,depth_mean,654,0.1439,0.56,0.0599,7.1204,0.1343,0.1493
+Australia,location,kriging,654,0.633,0.3667,0.4758,5.3172,0.6286,0.6373
+Australia,location,random_forest,654,0.661,0.3524,0.4855,5.2675,0.6502,0.6715
+Australia,location,forest_kriging,654,0.6869,0.3387,0.5655,4.84,0.6722,0.6987
+Australia,location,forest_neighbours,654,0.6481,0.359,0.4949,5.2188,0.6375,0.6563
+Australia,location,forest_embeddings,654,0.6469,0.3596,0.4834,5.2782,0.6338,0.6596
+Australia,location,no_graph,654,0.5894,0.3878,0.4463,5.4636,0.5696,0.6089
+Australia,location,gcn_all_depths_raw_xy,654,0.3173,0.5,0.175,6.67,0.2849,0.3445
+Australia,location,gcn_all_depths,654,0.3309,0.4951,0.1725,6.6791,0.3142,0.3436
+Australia,location,gcn_same_depth,654,0.5408,0.4102,0.3019,6.1044,0.5328,0.5502
+Australia,location,gcn_knn,654,0.5767,0.3938,0.4281,5.5534,0.5679,0.5826
+Australia,location,sage_knn,654,0.5609,0.4011,0.4244,5.5717,0.5512,0.5732
+Australia,location,sage_knn_carbon,654,0.6127,0.3767,0.4807,5.2917,0.597,0.6262
+Australia,block,depth_mean,654,-0.0276,0.6125,-0.0556,7.5378,-0.1363,0.1421
+Australia,block,kriging,654,0.3251,0.4971,0.1667,6.7033,0.2892,0.3727
+Australia,block,random_forest,654,0.4871,0.4334,0.3484,5.9269,0.4558,0.5181
+Australia,block,forest_kriging,654,0.4675,0.4417,0.3454,5.9402,0.4462,0.4834
+Australia,block,forest_neighbours,654,0.2375,0.5272,0.1488,6.7672,0.085,0.3416
+Australia,block,forest_embeddings,654,0.4731,0.4393,0.357,5.8877,0.4516,0.4857
+Australia,block,no_graph,654,0.4156,0.4626,0.3467,5.9345,0.3904,0.4451
+Australia,block,gcn_all_depths_raw_xy,654,0.1455,0.5584,0.1258,6.8596,0.0015,0.2651
+Australia,block,gcn_all_depths,654,0.1658,0.5526,0.1355,6.8267,0.1182,0.2293
+Australia,block,gcn_same_depth,654,0.3646,0.4825,0.1891,6.5807,0.3497,0.3815
+Australia,block,gcn_knn,654,0.4009,0.4685,0.2904,6.1857,0.3923,0.4176
+Australia,block,sage_knn,654,0.3831,0.4754,0.329,6.0141,0.3613,0.3968
+Australia,block,sage_knn_carbon,654,0.3439,0.4898,0.2733,6.259,0.2862,0.422
+Benin,location,depth_mean,523,0.1022,0.5655,0.0032,11.4391,0.1,0.1047
+Benin,location,kriging,523,0.2712,0.5095,0.1735,10.4161,0.2668,0.2765
+Benin,location,random_forest,523,0.5682,0.3922,0.4272,8.6697,0.5611,0.5768
+Benin,location,forest_kriging,523,0.5869,0.3836,0.4539,8.4658,0.5817,0.5926
+Benin,location,forest_neighbours,523,0.5574,0.397,0.3995,8.877,0.5422,0.5736
+Benin,location,forest_embeddings,523,0.5726,0.3902,0.4415,8.561,0.5655,0.5798
+Benin,location,no_graph,523,0.5063,0.4193,0.4058,8.8285,0.4912,0.5149
+Benin,location,gcn_all_depths_raw_xy,523,0.1213,0.5595,0.0924,10.9138,0.1076,0.1474
+Benin,location,gcn_all_depths,523,0.1008,0.5659,0.0721,11.0365,0.0754,0.1171
+Benin,location,gcn_same_depth,523,0.2033,0.5326,0.1467,10.5818,0.1586,0.2436
+Benin,location,gcn_knn,523,0.2759,0.5078,0.237,10.0075,0.2508,0.2913
+Benin,location,sage_knn,523,0.4878,0.4271,0.3448,9.2653,0.4657,0.5112
+Benin,location,sage_knn_carbon,523,0.4897,0.4264,0.4037,8.847,0.4797,0.5003
+South Africa,location,depth_mean,517,-0.0063,0.7948,-0.0825,11.803,-0.0077,-0.0046
+South Africa,location,kriging,517,0.5166,0.5509,0.241,9.8829,0.5099,0.521
+South Africa,location,random_forest,517,0.7368,0.4064,0.4608,8.3298,0.7334,0.7407
+South Africa,location,forest_kriging,517,0.7428,0.4018,0.4679,8.2752,0.7408,0.7463
+South Africa,location,forest_neighbours,517,0.7192,0.4198,0.4168,8.6633,0.7152,0.7226
+South Africa,location,forest_embeddings,517,0.7204,0.4188,0.4457,8.4452,0.7086,0.7343
+South Africa,location,no_graph,517,0.6865,0.4433,0.468,8.273,0.6583,0.7054
+South Africa,location,gcn_all_depths_raw_xy,517,0.6497,0.4689,0.3964,8.8133,0.6353,0.6611
+South Africa,location,gcn_all_depths,517,0.6497,0.4688,0.3922,8.8428,0.6377,0.6631
+South Africa,location,gcn_same_depth,517,0.6543,0.4658,0.3967,8.8105,0.6457,0.6633
+South Africa,location,gcn_knn,517,0.5162,0.551,0.275,9.6591,0.5021,0.5281
+South Africa,location,sage_knn,517,0.6953,0.4373,0.4585,8.346,0.6911,0.6984
+South Africa,location,sage_knn_carbon,517,0.7127,0.4246,0.4888,8.1103,0.7054,0.7164
+South Africa,block,depth_mean,517,-0.0374,0.8069,-0.1023,11.9104,-0.065,-0.0228
+South Africa,block,kriging,517,0.4362,0.5949,0.1769,10.2919,0.4313,0.4407
+South Africa,block,random_forest,517,0.6983,0.4351,0.4316,8.5523,0.6947,0.7037
+South Africa,block,forest_kriging,517,0.7024,0.4322,0.4384,8.5014,0.6996,0.7055
+South Africa,block,forest_neighbours,517,0.6743,0.4521,0.4025,8.7679,0.6674,0.6857
+South Africa,block,forest_embeddings,517,0.67,0.4552,0.407,8.7358,0.6679,0.6715
+South Africa,block,no_graph,517,0.6595,0.4621,0.4489,8.4209,0.6301,0.6743
+South Africa,block,gcn_all_depths_raw_xy,517,0.6171,0.49,0.3753,8.9651,0.5857,0.6375
+South Africa,block,gcn_all_depths,517,0.6252,0.4848,0.3663,9.0278,0.6011,0.6498
+South Africa,block,gcn_same_depth,517,0.6286,0.4826,0.3727,8.9833,0.608,0.6568
+South Africa,block,gcn_knn,517,0.4791,0.5718,0.2362,9.9138,0.4712,0.4925
+South Africa,block,sage_knn,517,0.6543,0.4656,0.4317,8.5519,0.623,0.6766
+South Africa,block,sage_knn_carbon,517,0.6417,0.474,0.4438,8.4591,0.6134,0.6613
+Kenya,location,depth_mean,502,0.001,0.8191,-0.0742,18.182,-0.0017,0.0035
+Kenya,location,kriging,502,0.4653,0.5992,0.2602,15.0889,0.4538,0.4797
+Kenya,location,random_forest,502,0.5967,0.5204,0.4014,13.5716,0.5894,0.606
+Kenya,location,forest_kriging,502,0.6078,0.5132,0.4427,13.0952,0.6005,0.6155
+Kenya,location,forest_neighbours,502,0.588,0.526,0.4031,13.5531,0.5829,0.5952
+Kenya,location,forest_embeddings,502,0.5706,0.537,0.4594,12.897,0.5618,0.5772
+Kenya,location,no_graph,502,0.5525,0.5482,0.2915,14.7127,0.5437,0.5669
+Kenya,location,gcn_all_depths_raw_xy,502,0.5609,0.5429,0.3852,13.7419,0.5361,0.5737
+Kenya,location,gcn_all_depths,502,0.5392,0.5562,0.3104,14.5542,0.5215,0.5573
+Kenya,location,gcn_same_depth,502,0.5548,0.5468,0.3821,13.7899,0.5488,0.5617
+Kenya,location,gcn_knn,502,0.4796,0.5912,0.3306,14.3527,0.475,0.4863
+Kenya,location,sage_knn,502,0.5335,0.5596,0.3708,13.9132,0.5089,0.554
+Kenya,location,sage_knn_carbon,502,0.5183,0.5687,0.3602,14.0324,0.5147,0.5257
+Kenya,block,depth_mean,502,-0.0405,0.8359,-0.1023,18.4185,-0.0697,-0.0206
+Kenya,block,kriging,502,0.1993,0.7332,0.036,17.2242,0.1732,0.2276
+Kenya,block,random_forest,502,0.5257,0.5644,0.3127,14.543,0.52,0.5347
+Kenya,block,forest_kriging,502,0.5313,0.561,0.3165,14.5024,0.5206,0.5431
+Kenya,block,forest_neighbours,502,0.4391,0.6137,0.218,15.5133,0.4331,0.4458
+Kenya,block,forest_embeddings,502,0.4735,0.5946,0.2816,14.8691,0.4627,0.4874
+Kenya,block,no_graph,502,0.4698,0.5966,0.3508,14.1339,0.4427,0.4962
+Kenya,block,gcn_all_depths_raw_xy,502,0.4749,0.5936,0.313,14.5387,0.4457,0.5179
+Kenya,block,gcn_all_depths,502,0.4572,0.6036,0.3022,14.6453,0.4333,0.486
+Kenya,block,gcn_same_depth,502,0.469,0.5971,0.3487,14.151,0.4464,0.4944
+Kenya,block,gcn_knn,502,0.3954,0.6372,0.29,14.7731,0.3822,0.4023
+Kenya,block,sage_knn,502,0.3853,0.6406,0.2294,15.3281,0.255,0.4802
+Kenya,block,sage_knn_carbon,502,0.4277,0.6196,0.3082,14.5872,0.3999,0.4773

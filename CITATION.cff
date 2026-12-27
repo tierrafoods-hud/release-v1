@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "soilgraph: when a spatial graph helps to predict soil organic carbon from sparse profiles"
+version: 1.0.0
+license: GPL-3.0-only
+repository-code: "https://github.com/tierrafoods-hud/release-v1"
+authors:
+  - {family-names: Papadakis, given-names: Emmanuel, affiliation: University of Huddersfield}
+  - {family-names: Mallik, given-names: Gulger, affiliation: University of Huddersfield}
+  - {family-names: Ibrahim, given-names: Ahmed Aman, affiliation: University of Huddersfield}
+  - {family-names: Baryannis, given-names: George, affiliation: University of Huddersfield}
+  - {family-names: Altinalmazis-Kondylis, given-names: Andreas, affiliation: Tierrasphere}

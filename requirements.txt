@@ -1,0 +1,14 @@
+# Tested with Python 3.13 on Windows 11, CPU only.
+numpy==2.2.6
+pandas==2.2.3
+scipy==1.18.1
+scikit-learn==1.6.1
+matplotlib==3.10.0
+pyarrow==27.0.0
+joblib==1.6.0
+rasterio==1.5.2
+torch==2.7.1
+torch_geometric==2.8.1
+pytest==9.2.0
+# Mexican case study only
+pgmpy==1.0.0
